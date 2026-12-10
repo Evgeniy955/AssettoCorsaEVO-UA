@@ -4,17 +4,17 @@
 
 **Український переклад інтерфейсу, підказок, налаштувань і характеристик автомобілів**
 
-![Installer](https://img.shields.io/badge/інсталятор-публікація%20готується-ff174f?style=for-the-badge)
+![Installer](https://img.shields.io/badge/інсталятор-v0.5.14--експериментальний-ff174f?style=for-the-badge)
 ![Game](https://img.shields.io/badge/Assetto_Corsa_EVO-v0.10-168fff?style=for-the-badge)
 ![Build](https://img.shields.io/badge/Steam_build-27201243%20у%20перевірці-168fff?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/платформа-Windows-1f6feb?style=for-the-badge&logo=windows)
 [![Last update](https://img.shields.io/github/last-commit/Evgeniy955/AssettoCorsaEVO-UA/main?style=for-the-badge&label=оновлено)](https://github.com/Evgeniy955/AssettoCorsaEVO-UA/commits/main/)
 
-### [⬇️ Завантажити інсталятор](https://github.com/Evgeniy955/AssettoCorsaEVO-UA/releases)
+### [⬇️ Завантажити інсталятор](https://github.com/Evgeniy955/AssettoCorsaEVO-UA/releases/download/v0.5.14/AssettoCorsaEVO_UA_Installer_v0.5.14.exe)
 
 [Переглянути всі версії та нотатки до релізів](https://github.com/Evgeniy955/AssettoCorsaEVO-UA/releases)
 
-Актуальна версія перекладу проходить перевірку в грі. Перший реліз у цьому репозиторії ще не опубліковано.
+Експериментальна збірка: перевірка встановлення, відновлення та відображення в грі ще триває.
 
 </div>
 
@@ -49,7 +49,7 @@
 |---|---:|
 | Assetto Corsa EVO | `0.10` |
 | Steam build, для якого готується оновлення | `27201243` |
-| Інсталятор у цьому репозиторії | Ще не опубліковано |
+| Інсталятор у цьому репозиторії | `0.5.14` — експериментальний |
 | Операційна система | Windows |
 | Мовний слот гри | `uk` — Українська |
 
@@ -57,7 +57,7 @@
 
 ## Встановлення
 
-Після публікації перевіреного релізу:
+Щоб установити експериментальну збірку:
 
 1. Завантажте інсталятор зі [сторінки релізів](https://github.com/Evgeniy955/AssettoCorsaEVO-UA/releases).
 2. Закрийте **Assetto Corsa EVO**.
@@ -71,7 +71,7 @@
 
 ## Перевірка оновлень інсталятора
 
-Нові версії та нотатки до них публікуватимуться на [сторінці релізів](https://github.com/Evgeniy955/AssettoCorsaEVO-UA/releases). Доступність вбудованої перевірки оновлень залежить від версії інсталятора.
+Нові версії та нотатки до них публікуються на [сторінці релізів](https://github.com/Evgeniy955/AssettoCorsaEVO-UA/releases). Вбудована перевірка оновлень v0.5.14 звертається до попереднього каталогу `Games-translate`, тому перевіряйте релізи цього репозиторію вручну.
 
 ## Відновлення оригінальних файлів
 
@@ -81,14 +81,14 @@
 
 ## Контрольна сума інсталятора
 
-Контрольну суму SHA-256 буде наведено після публікації перевіреного інсталятора.
+SHA-256 для `AssettoCorsaEVO_UA_Installer_v0.5.14.exe`: `7BB42FDA90BCB2446B67D8CE3F34F1A790E3F2DE67755A6A0E827F6122932B9F`.
 
 ## Важливо
 
 - Це неофіційна локалізація для української спільноти.
 - Перед установленням або відновленням повністю закрийте гру.
 - Використовуйте інсталятор, сумісний із вашою версією гри.
-- Перевірка відображення актуального перекладу в грі ще триває.
+- Встановлення та відновлення v0.5.14 у грі не перевірено; виправлення накладання на екрані Spa також очікує перевірки.
 
 ---
 
