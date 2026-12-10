@@ -4,13 +4,13 @@
 
 **Український переклад інтерфейсу, підказок, налаштувань і характеристик автомобілів**
 
-![Installer](https://img.shields.io/badge/інсталятор-v0.5.14--експериментальний-ff174f?style=for-the-badge)
+![Installer](https://img.shields.io/badge/інсталятор-v0.5.15--експериментальний-ff174f?style=for-the-badge)
 ![Game](https://img.shields.io/badge/Assetto_Corsa_EVO-v0.10-168fff?style=for-the-badge)
 ![Build](https://img.shields.io/badge/Steam_build-27201243%20у%20перевірці-168fff?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/платформа-Windows-1f6feb?style=for-the-badge&logo=windows)
 [![Last update](https://img.shields.io/github/last-commit/Evgeniy955/AssettoCorsaEVO-UA/main?style=for-the-badge&label=оновлено)](https://github.com/Evgeniy955/AssettoCorsaEVO-UA/commits/main/)
 
-### [⬇️ Завантажити інсталятор](https://github.com/Evgeniy955/AssettoCorsaEVO-UA/releases/download/v0.5.14/AssettoCorsaEVO_UA_Installer_v0.5.14.exe)
+### [⬇️ Завантажити інсталятор](https://github.com/Evgeniy955/AssettoCorsaEVO-UA/releases/download/v0.5.15/AssettoCorsaEVO_UA_Installer_v0.5.15.exe)
 
 [Переглянути всі версії та нотатки до релізів](https://github.com/Evgeniy955/AssettoCorsaEVO-UA/releases)
 
@@ -49,7 +49,7 @@
 |---|---:|
 | Assetto Corsa EVO | `0.10` |
 | Steam build, для якого готується оновлення | `27201243` |
-| Інсталятор у цьому репозиторії | `0.5.14` — експериментальний |
+| Інсталятор у цьому репозиторії | `0.5.15` — експериментальний |
 | Операційна система | Windows |
 | Мовний слот гри | `uk` — Українська |
 
@@ -71,7 +71,7 @@
 
 ## Перевірка оновлень інсталятора
 
-Нові версії та нотатки до них публікуються на [сторінці релізів](https://github.com/Evgeniy955/AssettoCorsaEVO-UA/releases). Вбудована перевірка оновлень v0.5.14 звертається до попереднього каталогу `Games-translate`, тому перевіряйте релізи цього репозиторію вручну.
+Нові версії та нотатки до них публікуються на [сторінці релізів](https://github.com/Evgeniy955/AssettoCorsaEVO-UA/releases). Вбудована перевірка оновлень v0.5.15 звертається до попереднього каталогу `Games-translate`, тому перевіряйте релізи цього репозиторію вручну.
 
 ## Відновлення оригінальних файлів
 
@@ -81,14 +81,14 @@
 
 ## Контрольна сума інсталятора
 
-SHA-256 для `AssettoCorsaEVO_UA_Installer_v0.5.14.exe`: `7BB42FDA90BCB2446B67D8CE3F34F1A790E3F2DE67755A6A0E827F6122932B9F`.
+SHA-256 для `AssettoCorsaEVO_UA_Installer_v0.5.15.exe`: `1DAD8291006B0571515BECF2316F2CC68AA81368A47FE42D109AA8622A10EB95`.
 
 ## Важливо
 
 - Це неофіційна локалізація для української спільноти.
 - Перед установленням або відновленням повністю закрийте гру.
 - Використовуйте інсталятор, сумісний із вашою версією гри.
-- Встановлення та відновлення v0.5.14 у грі не перевірено; виправлення накладання на екрані Spa також очікує перевірки.
+- Встановлення та відновлення v0.5.15 у грі не перевірено; виправлення накладання на екрані Spa також очікує перевірки.
 
 ---
 
