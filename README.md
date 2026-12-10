@@ -5,6 +5,7 @@
 **Український переклад інтерфейсу, підказок, налаштувань і характеристик автомобілів**
 
 ![Installer](https://img.shields.io/badge/інсталятор-публікація%20готується-ff174f?style=for-the-badge)
+![Game](https://img.shields.io/badge/Assetto_Corsa_EVO-v0.10-168fff?style=for-the-badge)
 ![Build](https://img.shields.io/badge/Steam_build-27201243%20у%20перевірці-168fff?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/платформа-Windows-1f6feb?style=for-the-badge&logo=windows)
 [![Last update](https://img.shields.io/github/last-commit/Evgeniy955/AssettoCorsaEVO-UA/main?style=for-the-badge&label=оновлено)](https://github.com/Evgeniy955/AssettoCorsaEVO-UA/commits/main/)
@@ -46,6 +47,7 @@
 
 | Компонент | Версія |
 |---|---:|
+| Assetto Corsa EVO | `0.10` |
 | Steam build, для якого готується оновлення | `27201243` |
 | Інсталятор у цьому репозиторії | Ще не опубліковано |
 | Операційна система | Windows |
