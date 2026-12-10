@@ -9,7 +9,9 @@
 ![Platform](https://img.shields.io/badge/платформа-Windows-1f6feb?style=for-the-badge&logo=windows)
 [![Last update](https://img.shields.io/github/last-commit/Evgeniy955/AssettoCorsaEVO-UA/main?style=for-the-badge&label=оновлено)](https://github.com/Evgeniy955/AssettoCorsaEVO-UA/commits/main/)
 
-### [📦 Релізи та нотатки до версій](https://github.com/Evgeniy955/AssettoCorsaEVO-UA/releases)
+### [⬇️ Завантажити інсталятор](https://github.com/Evgeniy955/AssettoCorsaEVO-UA/releases)
+
+[Переглянути всі версії та нотатки до релізів](https://github.com/Evgeniy955/AssettoCorsaEVO-UA/releases)
 
 Актуальна версія перекладу проходить перевірку в грі. Перший реліз у цьому репозиторії ще не опубліковано.
 
