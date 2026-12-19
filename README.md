@@ -4,17 +4,17 @@
 
 **Український переклад інтерфейсу, підказок, налаштувань і характеристик автомобілів**
 
-![Installer](https://img.shields.io/badge/інсталятор-v0.6.8-ff174f?style=for-the-badge)
-![Game](https://img.shields.io/badge/Assetto_Corsa_EVO-v0.10.1-168fff?style=for-the-badge)
-![Build](https://img.shields.io/badge/Steam_build-27315482%20у%20перевірці-168fff?style=for-the-badge)
+![Installer](https://img.shields.io/badge/інсталятор-v0.6.10-ff174f?style=for-the-badge)
+![Game](https://img.shields.io/badge/Assetto_Corsa_EVO-v0.10.2-168fff?style=for-the-badge)
+![Build](https://img.shields.io/badge/Steam_build-27449094%20у%20перевірці-168fff?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/платформа-Windows-1f6feb?style=for-the-badge&logo=windows)
 [![Last update](https://img.shields.io/github/last-commit/Evgeniy955/AssettoCorsaEVO-UA/main?style=for-the-badge&label=оновлено)](https://github.com/Evgeniy955/AssettoCorsaEVO-UA/commits/main/)
 
-### [⬇️ Завантажити інсталятор](https://github.com/Evgeniy955/AssettoCorsaEVO-UA/releases/download/v0.6.8/AssettoCorsaEVO_UA_Installer_v0.6.8.exe)
+### [⬇️ Завантажити інсталятор](https://github.com/Evgeniy955/AssettoCorsaEVO-UA/releases/download/v0.6.10/AssettoCorsaEVO_UA_Installer_v0.6.10.exe)
 
 [Переглянути всі версії та нотатки до релізів](https://github.com/Evgeniy955/AssettoCorsaEVO-UA/releases)
 
-Встановлення й відновлення перевірено на ізольованому пакеті; оновлення v0.6.8 виконано на встановленій грі. Візуальна перевірка описів автомобілів і екрана завантаження триває.
+Встановлення, відновлення й повторне встановлення перевірено на ізольованому пакеті; v0.6.10 встановлено на гру, файли перевірено. Візуальна перевірка описів автомобілів і екрана завантаження триває.
 
 </div>
 
@@ -47,9 +47,9 @@
 
 | Компонент | Версія |
 |---|---:|
-| Assetto Corsa EVO | `0.10.1` |
-| Steam build, для якого готується оновлення | `27315482` |
-| Інсталятор у цьому репозиторії | `0.6.8` |
+| Assetto Corsa EVO | `0.10.2` |
+| Steam build, перевірений за ресурсами | `27449094` |
+| Інсталятор у цьому репозиторії | `0.6.10` |
 | Операційна система | Windows |
 | Мовний слот гри | `uk` — Українська |
 
@@ -81,7 +81,7 @@
 
 ## Контрольна сума інсталятора
 
-SHA-256 для `AssettoCorsaEVO_UA_Installer_v0.6.8.exe`: `A1B4568D8CA2C6D1F77893A7A5FBFD7B8C4E3F1B1A3D7406B36C45F8A5738D7C`.
+SHA-256 для `AssettoCorsaEVO_UA_Installer_v0.6.10.exe`: `DA45F9F59BB0097ADB7E48D52BCDA69F3F5F47FF706CC7C0BDC486C7F1024248`.
 
 ## Важливо
 
